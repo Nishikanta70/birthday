@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Itishree 💖</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    
+<!-- ================= LOADER ================= -->
+<div id="loader">
+    <div class="loader-heart">💖</div>
+    <p>Loading Love...</p>
+</div>
+
+<!-- ================= PASSWORD SCREEN ================= -->
+<section id="lockScreen" class="lock-screen">
+
+    <div class="lock-box">
+
+        <h2>Only For DHANA 💗</h2>
+        <h1>Birthday Surprise</h1>
+
+        <div class="input-group">
+            <input type="password" id="password" placeholder="Enter Secret Password">
+            <span id="eyeBtn" onclick="togglePass()">👁</span>
+        </div>
+
+        <button onclick="unlockSite()">Unlock My Heart 💖</button>
+
+        <small id="wrongText"></small>
+
+    </div>
+
+</section>
+
+<!-- ================= MAIN WEBSITE ================= -->
+<main id="mainSite" class="hidden">
+
+<!-- ================= HERO SECTION ================= -->
+<section class="hero">
+
+    <!-- Floating Photos -->
+    <div class="memory-photos">
+
+        <img src="images/photo7.jpeg" class="mem p1">
+        <img src="images/photo2.jpeg" class="mem p2">
+        <img src="images/photo3.jpeg" class="mem p3">
+        <img src="images/photo4.jpeg" class="mem p4">
+        <img src="images/photo5.jpeg" class="mem p5">
+        <img src="images/photo6.jpeg" class="mem p6">
+
+    </div>
+    <!-- ADD THIS INSIDE <section class="hero"> 
+Place above <div class="hero-card"> -->
+
+<div class="hero-decor">
+
+    <div class="hero-crown">👑</div>
+
+
+
+    <!-- REPLACE OLD 3 BUTTERFLIES WITH THIS
+Inside hero-decor -->
+
+<div class="hero-butterfly b1">🦋</div>
+<div class="hero-butterfly b2">🦋</div>
+<div class="hero-butterfly b3">🦋</div>
+<div class="hero-butterfly b4">🦋</div>
+<div class="hero-butterfly b5">🦋</div>
+<div class="hero-butterfly b6">🦋</div>
+<div class="hero-butterfly b7">🦋</div>
+<div class="hero-butterfly b8">🦋</div>
+
+</div>
+
+    <!-- Hero Card -->
+    <div class="hero-card">
+
+        <h2 class="hero-top">Happy Birthday</h2>
+
+        <h1 class="hero-name">Itishree 💗</h1>
+
+        <p class="hero-line" id="heroQuote">
+            You are my happiness, my peace, my forever love.
+        </p>
+
+        <!-- Countdown -->
+        <div class="hero-countdown-box">
+
+            <h3>Your Special Day 🎂</h3>
+
+            <div id="countdown">
+                00d 00h 00m 00s
+            </div>
+
+        </div>
+
+        <div class="hero-divider"></div>
+
+        <button class="hero-btn" onclick="scrollNext()">
+            Open Surprise ✨
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ================= MESSAGE ================= -->
+<!-- REPLACE ONLY THIS SECTION IN HTML -->
+
+<section class="message">
+
+    <div class="glass-card message-premium">
+
+        <div class="msg-top-icon">💌✨</div>
+
+        <h2>A Special Message For You</h2>
+
+        <p class="msg-subline">
+            Every word comes straight from my heart ❤️
+        </p>
+
+        <div class="quote-line"></div>
+
+        <p id="typingText"></p>
+
+        <div class="message-hearts">
+            <span>💖</span>
+            <span>💕</span>
+            <span>✨</span>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= MEMORIES ================= -->
+<section class="memories">
+
+    <h2>Our Beautiful Memories 📸</h2>
+
+    <div class="slider">
+
+        <div class="slides">
+            
+            <img src="images/photo8.jpeg">
+            <img src="images/photo13.png">
+            <img src="images/photo15.png">
+            <img src="images/photo12.jpeg">
+            <img src="images/photo14.png">
+
+        </div>
+        <!-- ADD THIS INSIDE .slider
+Place BELOW <div class="slides"> and ABOVE buttons -->
+
+<div class="memory-caption" id="memoryCaption">
+    Our Beautiful Memories 💖
+</div>
+
+<div class="memory-progress">
+    <div class="memory-bar" id="memoryBar"></div>
+</div>
+
+<div class="memory-petals"></div>
+
+        <button class="prev" onclick="prevSlide()">❮</button>
+        <button class="next" onclick="nextSlide()">❯</button>
+
+    </div>
+
+</section>
+
+<!-- ================= LOVE STORY ================= -->
+<section class="timeline">
+
+<h2>Our Love Story 💞</h2>
+<p class="story-sub">Every chapter with you is beautiful</p>
+
+<div class="love-line"></div>
+
+<!-- REPLACE ONLY YOUR TIMELINE SECTION STORY CARDS
+Keep section/timeline title same -->
+
+<div class="story-card left reveal">
+    <img src="images/photo18.jpeg" class="story-img">
+    <span>💌</span>
+    <h3>First Talk</h3>
+    <p>The first conversation with you became unforgettable.</p>
+</div>
+
+<div class="story-card right reveal">
+    <img src="images/photo12.jpeg" class="story-img">
+    <span>💖</span>
+    <h3>Love Began</h3>
+    <p>The moment my heart quietly chose only you.</p>
+</div>
+
+<div class="story-card left reveal">
+    <img src="images/photo16.jpeg" class="story-img">
+    <span>🌹</span>
+    <h3>Beautiful Memories</h3>
+    <p>Every moment with you became my favorite memory.</p>
+</div>
+
+<div class="story-card right reveal">
+    <img src="images/photo8.jpeg" class="story-img">
+    <span>🤍</span>
+    <h3>My Safe Place</h3>
+    <p>No matter the day, you always feel like peace.</p>
+</div>
+
+<div class="story-card left reveal">
+    <img src="images/photo17.jpeg" class="story-img">
+    <span>✨</span>
+    <h3>Still Choosing You</h3>
+    <p>Every day my heart chooses you again.</p>
+</div>
+
+<div class="story-card right reveal">
+    <img src="images/photo14.png" class="story-img">
+    <span>💍</span>
+    <h3>Forever Us</h3>
+    <p>A future where we stay together always.</p>
+</div>
+<!-- ================= PREMIUM GIFT SECTION ================= -->
+<section class="gift">
+
+<!-- REPLACE ONLY INNER CONTENT OF <section class="gift"> -->
+
+<div class="gift-lights"></div>
+
+<div class="gift-vault-card">
+
+<div class="love-sky">
+...
+</div>
+
+<!-- ADD NEW HEART PHOTO HERE -->
+<div class="vault-icon heart-photo">
+
+    <img src="images/photo12.jpeg" alt="Love Photo">
+
+    <span class="heart-float h1">💕</span>
+    <span class="heart-float h2">💗</span>
+    <span class="heart-float h3">❤️</span>
+    <span class="heart-float h4">💞</span>
+
+</div>
+
+<div class="vault-icon">❤️</div>
+
+<h2 class="vault-title">
+    DHANA BIRTHDAY GIFT
+</h2>
+
+    <p class="vault-text">
+        A surprise created only for the most precious girl in my life 💖
+    </p>
+
+    <div class="vault-line"></div>
+
+    <button class="vault-btn" onclick="showGift()">
+        Unlock Your Gift ✨
+    </button>
+
+</div>
+
+<!-- ================= FINAL ================= -->
+<section class="final">
+
+<h1>I Love You Itishree ❤️</h1>
+
+<p>Forever Yours, Nishikanta</p>
+
+</section>
+
+</main>
+
+<!-- ================= GIFT POPUP ================= -->
+<!-- ================= CAKE + PHOTO BALLOON GIFT POPUP ================= -->
+
+<div id="giftPopup" class="popup">
+
+
+<!-- REPLACE ONLY INNER CONTENT INSIDE
+<div id="giftPopup" class="popup"> -->
+
+<div class="royal-popup">
+
+    <!-- Glow Title -->
+    <h1 class="royal-title">
+        Happy Birthday DHANA 💗
+    </h1>
+
+    <!-- REPLACE YOUR side-fill HTML WITH THIS -->
+
+<div class="side-fill">
+
+    <span class="fill-icon f1">💗</span>
+    <span class="fill-icon f2">💗</span>
+    <span class="fill-icon f3">💗</span>
+    <span class="fill-icon f4">💗</span>
+
+    <span class="fill-icon f5">💗</span>
+    <span class="fill-icon f6">💗</span>
+    <span class="fill-icon f7">💗</span>
+    <span class="fill-icon f8">💗</span>
+
+</div>
+
+    <!-- Premium 3 Layer Cake -->
+    <div class="cake-stage" id="mainCake">
+
+        <div class="cake-candle"></div>
+        <div class="cake-flame">🔥</div>
+
+        <div class="cake-layer top-layer"></div>
+        <div class="cake-layer mid-layer"></div>
+        <div class="cake-layer base-layer"></div>
+
+        <div class="cake-stand"></div>
+
+    </div>
+
+    <!-- Romantic Text -->
+    <p class="royal-text" id="cakeMessage">
+        You are the sweetest part of my life,  
+        the smile behind my happiness,  
+        the peace inside my heart,  
+        and the most beautiful gift destiny gave me.  
+        Every moment with you feels magical,  
+        and every future with you feels worth dreaming of ❤️
+    </p>
+
+    <small class="royal-small">
+        One cut, endless love ✨
+    </small>
+
+    <!-- Buttons -->
+    <div class="royal-btns">
+
+        <button onclick="cutCake()">
+            🎂 Cut Cake
+        </button>
+
+        <button onclick="closeGift()">
+            ❌ Close
+        </button>
+
+    </div>
+
+</div>
+<!-- ================= MUSIC ================= -->
+<button id="musicBtn">🎵</button>
+
+<audio id="bgMusic" loop>
+<source src="music.mpeg" type="audio/mp3">
+</audio>
+
+<audio id="giftMusic">
+<source src="musics.mpeg" type="audio/mp3">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
